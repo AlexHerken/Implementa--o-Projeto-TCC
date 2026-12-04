@@ -1,0 +1,85 @@
+# Este repositorio publica somente codigo e arquivos de reproducao.
+# Todos os demais arquivos ficam ignorados por padrao.
+*
+
+# Permite percorrer as pastas em busca das excecoes abaixo.
+!*/
+
+# Metadados e documentacao essencial
+!.gitignore
+!README
+!README.*
+!LICENSE
+!LICENSE.*
+
+# Codigo Python e notebooks executaveis
+!*.py
+!*.pyi
+!*.ipynb
+
+# Scripts auxiliares
+!*.js
+!*.mjs
+!*.cjs
+!*.ts
+!*.sh
+!*.ps1
+!*.bat
+!*.cmd
+
+# Dependencias e configuracoes necessarias para reproducao
+!requirements*.txt
+!pyproject.toml
+!poetry.lock
+!Pipfile
+!Pipfile.lock
+!setup.py
+!setup.cfg
+!tox.ini
+!pytest.ini
+!environment.yml
+!environment.yaml
+!package.json
+!package-lock.json
+!yarn.lock
+!pnpm-lock.yaml
+!*.toml
+!*.ini
+!*.cfg
+!*.yml
+!*.yaml
+!.env.example
+!.env.sample
+
+# Dados, resultados e artefatos locais
+/DATASET/
+**/DATASET/
+**/outputs/
+**/results/
+**/checkpoints/
+**/logs/
+
+# Dependencias, ambientes, caches e configuracoes de IDE
+**/.venv/
+**/venv/
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.ipynb_checkpoints/
+**/.vscode/
+**/.idea/
+
+# Credenciais e chaves privadas
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+**/*.key
+**/*.pem
+**/*.pfx
+**/*.p12
+
+# Imagens, resultados, datasets, modelos treinados, arquivos compactados e
+# binarios permanecem ignorados pela regra geral (*) no inicio.

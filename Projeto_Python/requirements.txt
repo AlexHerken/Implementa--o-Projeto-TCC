@@ -1,0 +1,7 @@
+--index-url https://download.pytorch.org/whl/cu132
+
+torch==2.14.0+cu132
+torchvision==0.29.0+cu132
+numpy==2.5.2
+Pillow==12.3.0
+
